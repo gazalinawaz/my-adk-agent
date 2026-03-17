@@ -1,5 +1,6 @@
 const { LlmAgent, FunctionTool } = require('@google/adk');
-require('dotenv').config();
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 // AGENT APPROACH: LLM + Tools + Planning + Autonomous Actions
 // This agent can actually DO things, not just talk about them

@@ -1,5 +1,6 @@
 const { Gemini } = require('@google/adk');
-require('dotenv').config();
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 // NON-AGENT APPROACH: Simple LLM without tools or planning
 // This is just a basic chatbot that can only answer based on its training data

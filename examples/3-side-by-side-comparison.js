@@ -1,5 +1,6 @@
 const { Gemini, LlmAgent, FunctionTool } = require('@google/adk');
-require('dotenv').config();
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 // SIDE-BY-SIDE COMPARISON: Non-Agent vs Agent
 

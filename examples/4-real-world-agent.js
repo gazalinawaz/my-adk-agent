@@ -1,6 +1,7 @@
 const { LlmAgent, FunctionTool } = require('@google/adk');
 const fs = require('fs').promises;
-require('dotenv').config();
+const path = require('path');
+require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 // REAL-WORLD EXAMPLE: Customer Support Agent
 // This demonstrates a practical agent that can handle customer inquiries
