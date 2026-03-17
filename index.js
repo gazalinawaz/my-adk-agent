@@ -3,7 +3,7 @@ require('dotenv').config();
 
 // Create a simple agent
 const agent = new LlmAgent({
-  model: 'gemini-2.0-flash-exp',
+  model: 'gemini-2.5-flash',
   systemInstruction: `You are a helpful assistant that can answer questions and help with tasks.`,
 });
 
@@ -13,11 +13,13 @@ async function runAgent(userPrompt) {
   console.log(`User: ${userPrompt}\n`);
   
   try {
-    const result = await agent.run(userPrompt);
-    console.log(`Agent: ${result.output}\n`);
+    const result = await agent.runAsync(userPrompt);
+    const output = result.output || result.text || JSON.stringify(result);
+    console.log(`Agent: ${output}\n`);
     return result;
   } catch (error) {
     console.error('Error running agent:', error.message);
+    console.error('Full error:', error);
     throw error;
   }
 }
