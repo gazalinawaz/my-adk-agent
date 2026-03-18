@@ -10,7 +10,34 @@ A comprehensive hands-on project for learning AI Agents using Google's Agent Dev
 - **Real-world applications** of agent-based systems
 - **Practical implementation** with working code examples
 
-## 📁 Project Structure
+## � Modern AI Agent Protocols
+
+This project now includes guides for modern AI agent protocols based on [Google's Developer Guide](https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/):
+
+### The 6 Key Protocols
+
+1. **MCP** (Model Context Protocol) - Connect to tools & data without custom code
+2. **A2A** (Agent2Agent) - Multi-agent communication
+3. **UCP** (Universal Commerce) - Standardized e-commerce
+4. **AP2** (Agent Payments) - Secure payment authorization
+5. **A2UI** (Agent-to-UI) - Define UI components
+6. **AG-UI** (Agent-User Interaction) - Stream responses
+
+### 📖 New Documentation
+
+- **`MCP_SETUP_GUIDE.md`** - Detailed guide for each protocol with examples
+- **`PROTOCOLS_GUIDE.md`** - Quick reference and best practices
+- **`agent_with_mcp.js`** - Modern agent example with protocol support
+
+### 🎯 Your Evolution Path
+
+**Current:** Basic agent with custom tools ✅  
+**Next:** Add MCP for database/API access 🔄  
+**Future:** Multi-agent system with commerce & rich UI 🚀
+
+See `PROTOCOLS_GUIDE.md` for your roadmap!
+
+## �📁 Project Structure
 
 ```
 my-adk-agent/
